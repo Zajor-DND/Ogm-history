@@ -1,0 +1,16 @@
+{
+  "id": "ispoved-arxenix",
+  "title": "Исповедь — собор Ордена Арксеникса",
+  "description": "Приключение D&D 5e: сценарная книга, ретроспектива прошлых игр, 7 боевых сцен, портреты, изометрический ориентир цитадели и действия NPC с бросками атаки и спасбросков.",
+  "version": "1.0.0",
+  "compatibility": { "minimum": "14.367", "verified": "14.369" },
+  "authors": [{ "name": "ДНД" }],
+  "system": "dnd5e",
+  "relationships": { "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.0.6" } }] },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/main.css"],
+  "license": "LICENSE",
+  "url": "https://github.com/Zajor-DND/Ogm-history/tree/main/foundry/ispoved-arxenix",
+  "manifest": "https://raw.githubusercontent.com/Zajor-DND/Ogm-history/main/foundry/ispoved-arxenix/module.json",
+  "download": "https://github.com/Zajor-DND/Ogm-history/releases/download/ispoved-arxenix-v1.0.0/ispoved-arxenix-v1.0.0.zip"
+}
